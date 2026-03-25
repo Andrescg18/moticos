@@ -1,0 +1,45 @@
+<app-header></app-header>
+
+<!-- HERO -->
+<section class="bg-dark text-white text-center py-5">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Motos Clásicas</h1>
+    <p class="lead">Revive la elegancia de las leyendas sobre ruedas</p>
+    <a routerLink="/coleccion" class="btn btn-danger btn-lg mt-3">
+      Explorar colección
+    </a>
+  </div>
+</section>
+
+<!-- CATALOGO -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Modelos Destacados</h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4" *ngFor="let moto of motos">
+        <div class="card h-100 shadow border-0 hover-card">
+
+          <img [src]="moto.imagen" class="card-img-top"
+               [alt]="moto.nombre">
+
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">{{ moto.nombre }}</h5>
+            <p class="card-text text-muted">
+              {{ moto.marca }} • {{ moto.anio }}
+            </p>
+            <a routerLink="/coleccion"
+               class="btn btn-outline-danger">
+              Ver colección
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>
