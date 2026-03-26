@@ -25,24 +25,27 @@ interface Moto {
 })
 export class InicioComponent {
 
-  motos: Moto[] = [
+motos: Moto[] = [
     {
       nombre: 'CB750',
       marca: 'Honda',
       anio: 1969,
-      imagen: 'moto1.jpg'
+      // NUEVO LINK 1
+      imagen: 'https://www.mcnews.com.au/wp-content/uploads/2023/01/Honda-CB750-CB750-K1.jpg'
     },
     {
       nombre: 'Bonneville T120',
       marca: 'Triumph',
       anio: 1959,
-      imagen: 'moto2.jpg'
+      // NUEVO LINK 2
+      imagen: 'https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?w=600'
     },
     {
       nombre: 'R75',
       marca: 'BMW',
       anio: 1941,
-      imagen: 'moto3.jpg'
+      // NUEVO LINK 3
+      imagen: 'https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?w=600'
     }
   ];
 

@@ -1,13 +1,21 @@
+/* Ajusta la imagen para que todas midan lo mismo */
+.card-img-top {
+  height: 250px;
+  object-fit: cover; /* Recorta la imagen para llenar el espacio sin estirarse */
+  border-bottom: 1px solid #eee;
+}
+
+/* Efecto visual para las tarjetas */
 .hover-card {
-  transition: transform .3s ease, box-shadow .3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .hover-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 15px 30px rgba(0,0,0,0.2) !important;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
 }
-
 .card-img-top {
-  height: 220px;
-  object-fit: cover;
+  height: 200px;
+  object-fit: cover; /* Esto hace que la imagen llene el espacio sin deformarse */
+  border-radius: 8px 8px 0 0;
 }

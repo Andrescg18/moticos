@@ -1,0 +1,59 @@
+/* 1. Efecto Elevación en las Tarjetas */
+.hover-card {
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+  overflow: hidden;
+  border: none !important;
+}
+
+.hover-card:hover {
+  transform: translateY(-12px); /* La tarjeta sube */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2) !important; /* Sombra más profunda */
+}
+
+/* 2. Efecto Zoom en la Imagen */
+.card {
+  overflow: hidden; /* Importante para que la imagen no se salga al crecer */
+}
+
+.card-img-top {
+  transition: transform 0.5s ease;
+  height: 250px;
+  object-fit: cover;
+}
+
+.hover-card:hover .card-img-top {
+  transform: scale(1.1); /* La imagen crece un poquito */
+}
+
+/* 3. Estilo Dinámico para el Botón */
+.btn-outline-danger {
+  transition: all 0.3s ease;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+  transform: scale(1.05);
+}
+
+/* 4. Estilo para el Footer (Imagen 2) */
+footer {
+  background: linear-gradient(to right, #1a1a1a, #333);
+  color: white;
+  padding: 40px 0;
+}
+
+footer a {
+  text-decoration: none;
+  transition: color 0.3s;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  color: #ff4d4d !important;
+}
